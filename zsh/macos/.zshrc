@@ -153,6 +153,13 @@ fi
 
 [[ -n "$DEBUG_DOTFILES" ]] && echo "Loaded .zshrc (macOS)."
 true  # Ensure shell startup exits 0 even when DEBUG_DOTFILES is unset
+
+###############################################################################
+# Java (OpenJDK 25)
+###############################################################################
+# Homebrew does not link openjdk@25 into its main bin folder, so add it here.
+# It goes first in PATH to take precedence over the macOS java stub. It has no
+# effect until the formula is installed: brew install openjdk@25
 export PATH="/opt/homebrew/opt/openjdk@25/bin:$PATH"
 
 # Pierre-OS data root — single relocatable home for agent-OS runtime data

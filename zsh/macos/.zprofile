@@ -1,7 +1,3 @@
-# The following lines were added by Docker Desktop to add commands to your PATH.
-export PATH="$PATH:$HOME/.docker/bin"
-# End of Docker Desktop section.
-
 #!/usr/bin/env zsh
 #
 # ~/.zprofile (macOS)
@@ -34,6 +30,17 @@ export PATH="$PATH:$HOME/.docker/bin"
 # On Intel Macs, it installs to /usr/local. This command sets up the correct
 # PATH, HOMEBREW_PREFIX, and related environment variables.
 eval "$(/opt/homebrew/bin/brew shellenv)"
+
+###############################################################################
+# Docker Desktop CLI
+###############################################################################
+# Provides docker, docker-compose and the credential helpers. The folder goes at
+# the end of PATH, so a command of the same name earlier in PATH wins.
+# Docker Desktop wrote the two marker comments below. They are kept so that its
+# section stays easy to recognize if an update adds it again at the top.
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:$HOME/.docker/bin"
+# End of Docker Desktop section.
 
 ###############################################################################
 # JetBrains Toolbox CLI
