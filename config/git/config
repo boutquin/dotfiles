@@ -70,7 +70,7 @@
 ###########################################################
 [push]
 	default = simple                       # Use the "simple" push strategy: push current branch to remote branch with same name
-	followTags = true                      # Push annotated tags whenever pushing commits
+	followTags = false                     # Never push tags implicitly: a v* tag on a private remote can start a publish. Push release tags explicitly
 
 ###########################################################
 # [fetch]
