@@ -77,3 +77,5 @@ Desktop.ini
 #    the !pattern syntax in that repository's local .gitignore file or
 #    place the item there instead of here.
 ############################################################
+
+**/.claude/.cc-writes/
