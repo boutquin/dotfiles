@@ -51,7 +51,7 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"
 
 # Python 3.9 user site-packages
-export PATH="/Users/pierre/Library/Python/3.9/bin:$PATH"
+export PATH="$HOME/Library/Python/3.9/bin:$PATH"
 
 # User-local binaries
 export PATH="$HOME/.local/bin:$PATH"
@@ -88,7 +88,7 @@ autoload -Uz compinit
 compinit -u
 
 # Docker CLI completions (added by Docker Desktop)
-fpath=(/Users/pierre/.docker/completions $fpath)
+fpath=($HOME/.docker/completions $fpath)
 
 ###############################################################################
 # Zsh History
@@ -121,7 +121,7 @@ setopt autopushd             # Automatically push directories to the directory s
 ###############################################################################
 # Bun Completions
 ###############################################################################
-[ -s "/Users/pierre/.bun/_bun" ] && source "/Users/pierre/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 ###############################################################################
 # iTerm2 Shell Integration

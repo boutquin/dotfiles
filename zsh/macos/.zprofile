@@ -1,5 +1,5 @@
 # The following lines were added by Docker Desktop to add commands to your PATH.
-export PATH="$PATH:/Users/pierre/.docker/bin"
+export PATH="$PATH:$HOME/.docker/bin"
 # End of Docker Desktop section.
 
 #!/usr/bin/env zsh
@@ -39,7 +39,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 # JetBrains Toolbox CLI
 ###############################################################################
 # Added by JetBrains Toolbox App. Provides CLI access to JetBrains IDEs.
-export PATH="$PATH:/Users/pierre/Library/Application Support/JetBrains/Toolbox/scripts"
+export PATH="$PATH:$HOME/Library/Application Support/JetBrains/Toolbox/scripts"
 
 ###############################################################################
 # Set XDG Base Directories
