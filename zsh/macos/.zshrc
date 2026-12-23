@@ -82,13 +82,16 @@ fi
 ###############################################################################
 # Zsh Completion
 ###############################################################################
+# Docker CLI completions. This must come before compinit, which only finds
+# completions in folders already listed in fpath. To create or refresh the file:
+#   mkdir -p ~/.docker/completions
+#   docker completion zsh > ~/.docker/completions/_docker
+fpath=($HOME/.docker/completions $fpath)
+
 # compinit sets up command completion (tab-completion for commands, flags, paths).
 # The -u flag skips checking file permissions for faster startup.
 autoload -Uz compinit
 compinit -u
-
-# Docker CLI completions (added by Docker Desktop)
-fpath=($HOME/.docker/completions $fpath)
 
 ###############################################################################
 # Zsh History
